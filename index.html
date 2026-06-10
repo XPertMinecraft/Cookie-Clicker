@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cookie Clicker</title>
+</head>
+<body>
+    <div class="box">
+        <h1>
+            <span id="counter"></span>
+            (x<span id="multiply"></span>)
+        </h1>
+        <button class="cookie" onclick="funClick()" id="cookieBut">
+            <img src="images/cookie.png">
+        </button>
+        <h2 id="bonus"></h2>
+    </div>
+    <div class="menu">
+        <div class="menu_item">
+            <div class="item_top">
+                <img src="images/cookie.png">
+                <h3>more cokies (You have: <span class="amountCounter">0</span>)</h3>
+            </div>
+            <div class="item_bottom">
+                <button class="buyBut" data-amount="0" data-num="0" data-price="10" data-multiply="0.5" onclick="funBuy(event)">Buy (<span class="price" data-price="10"></span>)</button>
+            </div>
+        </div>
+        <div class="menu_item">
+            <div class="item_top">
+                <img src="images/bittenCookie.png">
+                <h3>Tasty cokie (You have: <span class="amountCounter">0</span>)</h3>
+            </div>
+            <div class="item_bottom">
+                <button class="buyBut" data-amount="0" data-num="1" data-price="50" data-multiply="1" onclick="funBuy(event)">Buy (<span class="price" data-price="50"></span>)</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
